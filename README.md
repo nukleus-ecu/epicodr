@@ -1,6 +1,6 @@
 # epicodr <img src="man/figures/logo.png" align="right" width="100"/>
 
-Import, primary coding and export functions for data of the National Pandemic Cohort Network [NAPKON](https://www.napkon.de), [RAPID REVIVE trial](https://www.netzwerk-universitaetsmedizin.de/forschung/napkon-tip/studie-rapid-revive) and [NUM Study Network](https://sn.netzwerk-universitaetsmedizin.de/) Infectious Diseases.
+Import, primary coding and export functions for data of the National Pandemic Cohort Network [NAPKON](https://www.napkon.de), [RAPID REVIVE trial](https://www.netzwerk-universitaetsmedizin.de/forschung/napkon-tip/studie-rapid-revive) and [NUM Study Network Infectious Diseases](https://sn.netzwerk-universitaetsmedizin.de/).
 
 ## :floppy_disk: Versions & Download
 
@@ -76,15 +76,15 @@ write_tsExport(data_spss_export_prepared, format = "sav", path = "data/export/",
 ```
 
 3.  Run the script.
-4.  Data is exported to folder [data/export](data/export).
+4.  Data is exported to folder data/export.
 
 ### Alternative: Clone this Repository
 
 1.  Install a R runtime environment and git on your computer. Provide Internet access.
 2.  Clone this repository: `git clone https://github.com/nukleus-ecu/epicodr.git`
-3.  Export data from secuTrial and place the \*.zip file in [data/import/](data/import).
+3.  Export data from secuTrial and place the \*.zip file in data/import.
 4.  Create a new R script and add previously shown code for sample import, primary coding and SPSS export or create a new R script by yourself.
-5.  Data is exported to folder [data/export](data/export).
+5.  Data is exported to folder data/export.
 
 ## :pencil2: Supported data structure
 
@@ -100,4 +100,4 @@ This repository is structured as follows: - [R](R) contains all R code - [man](m
 
 ### :computer: R code structure
 
-The R code is structured as follows: - [R](R) contains platform independent and platform specific implementations: - [read-tsExport.R](R/write_tsExport.R) contains import functions - [write-tsExport.R](R/write_tsExport.R) contains export functions, e.g. for export to SPSS (.sav) - [primary-coding.R](R/primary-coding.R) contains platform independent helper functions used in platform specific primary coding scripts - [primary-coding-suep.R](R/primary-coding-suep.R) contains platform specific functions for primary coding for platform SUEP - [primary-coding-hap.R](R/primary-coding-hap.R) contains platform specific functions for primary coding for platform HAP - [primary-coding-pop.R](R/primary-coding-pop.R) contains platform specific functions for primary coding for platform POP - [primary-coding-rapid_revive.R](R/primary-coding-rapid_revive.R) contains platform specific functions for primary coding for the RAPID-REVIVE trial - [primary-coding-snid.R](R/primary-coding-snid.R) contains platform specific functions for primary coding for NUM study network Infectious Diseases
+The R code is structured as follows: - [R](R) contains platform independent and platform specific implementations: - [read-tsExport.R](R/read-tsExport.R) contains import functions - [write-tsExport.R](R/write-tsExport.R) contains export functions, e.g. for export to SPSS (.sav) - [primary-coding.R](R/primary-coding.R) contains platform independent helper functions used in platform specific primary coding scripts - [primary-coding-suep.R](R/primary-coding-suep.R) contains platform specific functions for primary coding for platform SUEP - [primary-coding-hap.R](R/primary-coding-hap.R) contains platform specific functions for primary coding for platform HAP - [primary-coding-pop.R](R/primary-coding-pop.R) contains platform specific functions for primary coding for platform POP - [primary-coding-rapid_revive.R](R/primary-coding-rapid_revive.R) contains platform specific functions for primary coding for the RAPID-REVIVE trial - [primary-coding-snid.R](R/primary-coding-snid.R) contains platform specific functions for primary coding for NUM study network Infectious Diseases
